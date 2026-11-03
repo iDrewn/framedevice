@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Framedevice – screenshot and video mockups for iPhone, iPad and Mac, and device info</title>
-  <meta name="description" content="Framedevice puts your screenshots and screen recordings in iPhone, iPhone Duo, iPad, Apple Watch and Mac frames, alone or several devices on one canvas, exports them as images or MP4 video. For iPhone, iPad and Mac.">
-  <meta name="theme-color" content="#c13be0">
+  <meta name="description" content="Framedevice puts screenshots and screen recordings in iPhone, iPad, Apple Watch and Mac frames, alone or side by side, and shows everything about your device. Now on the Mac. Made for iPhone Duo.">
+  <meta name="theme-color" content="#0a0716">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <meta property="og:title" content="Framedevice">
@@ -13,182 +13,94 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://idrewn.github.io/framedevice/">
   <meta property="og:image" content="https://idrewn.github.io/framedevice/assets/og.jpg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="motion.css">
+  <link rel="stylesheet" href="theme.css">
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="./"><img src="assets/favicon.png" alt="" width="28" height="28">Framedevice</a>
-    <nav aria-label="Main">
-      <a href="#features">Features</a>
-      <a href="#new">New</a>
-      <a href="#details">Details</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="support.html">Support</a>
-    </nav>
-  </div>
-</header>
-
+<div class="ambient" aria-hidden="true"></div>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="./"><img src="assets/icon.png" alt="" width="24" height="24">Framedevice</a>
+  <ul><li><a href="#mockups">Mockups</a></li><li><a href="#canvas">Canvas</a></li><li><a href="#details">New in 1.2</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="support.html">Support</a></li></ul>
+  <a class="buy" href="https://testflight.apple.com/join/SBDHbqY1">Join the beta</a>
+</div></header>
 <main>
-  <div class="wrap hero">
-    <img class="icon" src="assets/icon.png" alt="Framedevice app icon" width="128" height="128">
-    <h1>Framedevice</h1>
-    <p class="lead">Mockups for screenshots and screen recordings &ndash; on iPhone, iPad and now Mac. Made for iPhone Duo.</p>
-    <p style="margin:0 0 14px;"><a class="button" href="https://testflight.apple.com/join/SBDHbqY1" rel="noopener">Join the beta on TestFlight</a></p>
-    <span class="badge">In TestFlight beta &middot; iPhone, iPad and Mac</span>
-    <div class="showcase">
-      <img src="assets/mockup-duo-open.jpg" alt="A screenshot in an open iPhone Duo frame with a silver finish" width="1000" height="1000">
-      <img src="assets/mockup-iphone.jpg" alt="A screenshot in an iPhone frame with a blue finish" width="1000" height="1000">
-      <img src="assets/mockup-duo-closed.jpg" alt="A screenshot in a closed iPhone Duo frame with a gold finish" width="1000" height="1000">
+<section class="stage hero" id="top" style="--n:3.3" data-stage data-bg="#0a0716" data-glow="106,76,240">
+  <div class="pin">
+    <div class="hero-copy" data-beat="-1,-0.5,0.2,0.46" data-travel="-110">
+      <p class="eyebrow">iPhone · iPad · Apple Watch · Mac</p>
+      <h1>Framedevice.<br><span class="grad">Mockups, made easy.</span></h1>
+      <p class="lead">Mockups for screenshots and screen recordings, on iPhone, iPad and now Mac. Made for iPhone Duo.</p>
+      <div class="cta"><a class="pill fill" href="https://testflight.apple.com/join/SBDHbqY1">Join the beta</a><a class="pill line" href="#mockups">See what it does</a></div>
     </div>
-    <p class="sub" style="margin:14px auto 0;color:var(--muted);font-size:14px;">Mockups made with Framedevice, using a sample screenshot.</p>
+    <p class="hero-tag" data-beat="0.42,0.62,2,3" data-travel="50">Your screenshot.<br><span class="grad">In any frame.</span></p>
+    <div class="fan"><div class="device" data-motion="fan" data-i="0" data-n="3"><img src="assets/phone-backdrop.png" alt="Backdrops and shadows" width="1306" height="2360" loading=eager></div><div class="device" data-motion="fan" data-i="1" data-n="3"><img src="assets/phone-mockups.png" alt="Choosing a device frame" width="1306" height="2360"></div><div class="device" data-motion="fan" data-i="2" data-n="3"><img src="assets/phone-device.png" alt="Device information" width="1306" height="2360" loading=eager></div></div>
   </div>
-
-  <section id="features">
-    <div class="wrap">
-      <h2>Everything you need for a clean device shot</h2>
-      <p class="sub">Pick a screenshot, choose a frame and a backdrop, and export it in the size you need.</p>
-      <div class="grid">
-        <div class="card"><div class="glyph" aria-hidden="true">&#128241;</div><h3>Device mockups</h3>
-          <p>Put any screenshot in a frame for iPhone 16, 17 and 18, iPhone Duo, iPad, Apple Watch or MacBook, portrait or landscape, in the finishes Apple sells.</p></div>
-        <div class="card"><div class="glyph" aria-hidden="true">&#128187;</div><h3>Now on the Mac</h3>
-          <p>A Mac app with the same frames, backdrops and video export, a menu bar and keyboard shortcuts, drag and drop, and save to a file you choose.</p></div>
-        <div class="card"><div class="glyph" aria-hidden="true">&#9638;</div><h3>Several devices, one canvas</h3>
-          <p>Stand an iPhone, an iPad, a Watch or a Mac side by side, each with its own frame, finish and screenshot. Made for App Store and website images.</p></div>
-        <div class="card"><div class="glyph" aria-hidden="true">&#127910;</div><h3>Video in the frame</h3>
-          <p>Add a screen recording to any device, watch it play in the preview, and export the whole mockup as an MP4 to share or save.</p></div>
-        <div class="card"><div class="glyph" aria-hidden="true">&#11041;</div><h3>Made for iPhone Duo</h3>
-          <p>Split layouts, fold and hinge awareness, frames for every posture, and a layout that follows the device as you open and close it.</p></div>
-        <div class="card"><div class="glyph" aria-hidden="true">&#127912;</div><h3>Backdrops, shadows and sizes</h3>
-          <p>Your own gradients, patterns or a blurred screenshot, a floor reflection and soft shadow, a headline, then export for Instagram, 1080p, YouTube, link previews and the App Store.</p></div>
-        <div class="card"><div class="glyph" aria-hidden="true">&#8505;</div><h3>Everything about your device</h3>
-          <p>Hardware, battery, display, network, sensors, cameras and more, plus whether your iOS is up to date. Search it, or export the whole report as a PDF.</p></div>
-        <div class="card"><div class="glyph" aria-hidden="true">&#128274;</div><h3>Private by design</h3>
-          <p>No accounts, no ads and no tracking. Your screenshots, recordings and device details stay on your device. <a href="privacy.html">Read the privacy policy</a>.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="new">
-    <div class="wrap">
-      <h2>New in 1.2</h2>
-      <p class="sub">The biggest update so far, and Framedevice is now on the Mac.</p>
-      <div class="wideshots">
-        <figure><img src="assets/mockup-devices.jpg" alt="An iPhone, an iPad and an Apple Watch side by side on a purple and pink backdrop, with reflections" loading="lazy" width="1600" height="900"></figure>
-        <figure><img src="assets/mockup-mac.jpg" alt="An iPhone, a MacBook Pro and an Apple Watch Ultra side by side on an orange backdrop, with reflections" loading="lazy" width="1600" height="900"></figure>
-      </div>
-      <figure class="macshot">
-        <img src="assets/screen-mac.jpg" alt="The Framedevice Mac app with a MacBook Pro, an iPhone and an Apple Watch Ultra on one canvas, and the device list and glass tab bar beside it" loading="lazy" width="1600" height="1200">
-        <figcaption>Framedevice on the Mac</figcaption>
-      </figure>
-      <ul class="new-list">
-        <li><strong>On the Mac.</strong> A Mac app with the Mockups and About tabs, a menu bar, keyboard shortcuts (press &#8984;/ to see them), drag and drop, and Save As.</li>
-        <li><strong>No red dot in recordings.</strong> The red dot an iPhone shows in the Dynamic Island while it records the screen is found and painted over, so your mockup looks clean.</li>
-        <li><strong>In the share sheet.</strong> Choose pictures or videos in Photos, tap Share and pick Framedevice to put them straight into a mockup.</li>
-        <li><strong>Motion.</strong> Let the devices turn in, swing, zoom or rise and export the move as a video, with or without a screen recording.</li>
-        <li><strong>Callouts.</strong> Point at what matters with a ring, an arrow, a number or a label that you drag into place.</li>
-        <li><strong>Every size in one go.</strong> Pick the App Store sizes you need and export them all at once.</li>
-        <li><strong>Colors from your screenshot.</strong> One tap builds a backdrop from your screenshot&#8217;s own colors, worked out on your device.</li>
-        <li><strong>Text you can move.</strong> Add a headline and subtitle, then drag them anywhere on the canvas, even over the device. Choose alignment and a standard, rounded or serif style.</li>
-        <li><strong>Video in the frame.</strong> Add a screen recording to any device and export the whole mockup as an MP4.</li>
-        <li><strong>Several devices on one canvas.</strong> Up to four, each with its own frame, finish and screenshot, with a ready-made hero template.</li>
-        <li><strong>Apple Watch and Mac frames.</strong> Apple Watch Series 12 and Ultra 4, MacBook Pro 14 and 16 inch, MacBook Air 13 and 15 inch.</li>
-        <li><strong>iPhone 16, 17 and 18, and iPad.</strong> Every model, including 16e, 17e and iPhone Air.</li>
-        <li><strong>The finishes Apple sells.</strong> Each device offers its own colours, from Desert Titanium to Cosmic Orange and Night Sky.</li>
-        <li><strong>Floor reflection and contact shadow</strong> in the new Shadow tab.</li>
-        <li><strong>More backdrops.</strong> Your own gradients with an angle, patterns, or your screenshot enlarged and blurred.</li>
-        <li><strong>Hands-on.</strong> Drag, pinch and twist a device on the preview, save your favourite looks, and export as PNG or JPEG or copy the image.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <h2>A look inside</h2>
-      <p class="sub">Shown on an iPhone 18 Pro simulator.</p>
-      <div class="screens">
-        <figure><img src="assets/screen-mockups.jpg" alt="The Mockups screen with several devices on one canvas, reflections, and a glass tab bar for the controls" loading="lazy" width="800" height="1739"><figcaption>Mockups</figcaption></figure>
-        <figure><img src="assets/screen-backdrop.jpg" alt="The Backdrop controls with a grid of gradients, patterns, blurred and custom backdrops" loading="lazy" width="800" height="1739"><figcaption>Backdrops</figcaption></figure>
-        <figure><img src="assets/screen-device.jpg" alt="The Device screen with model, system and app details" loading="lazy" width="800" height="1739"><figcaption>Device info</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section id="details">
-    <div class="wrap">
-      <h2>The details</h2>
-      <p class="sub">What is in the app today.</p>
-      <div class="facts">
-        <div>
-          <h3>Frames</h3>
-          <ul>
-            <li>iPhone 16, 17 and 18 models, including 16e, 17e and iPhone Air, portrait and landscape</li>
-            <li>iPad Pro, iPad Air, iPad and iPad mini, portrait and landscape</li>
-            <li>Apple Watch Series 12 (46 and 42 mm) and Ultra 4</li>
-            <li>MacBook Pro 14 and 16 inch, MacBook Air 13 and 15 inch</li>
-            <li>iPhone Duo open and closed, portrait and landscape</li>
-            <li>The finishes Apple sells for each device</li>
-            <li>Picked automatically to match your device and posture, or pin the one you want</li>
-            <li>Up to four devices on one canvas, each with its own frame, finish and screenshot</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Backdrops and export</h3>
-          <ul>
-            <li>Aurora, Sunset, Graphite, your own gradients with an angle, patterns, a blurred screenshot, transparent, or your own photo</li>
-            <li>Floor reflection, contact shadow and full control of the shadow</li>
-            <li>Move, resize, rotate, flip and tilt each device, by sliders or by touch</li>
-            <li>Auto size, or Full HD, Story/Reel/TikTok, Instagram, YouTube, link preview, X post, and App Store sizes for iPhone, iPad, Mac and iPhone Duo</li>
-            <li>Headline and subtitle, ready-made templates, and your own saved looks</li>
-            <li>Export as PNG or JPEG, copy to the clipboard, save to Photos or share</li>
-            <li>Screen recordings export as MP4, up to 60 seconds, without sound</li>
-          </ul>
-        </div>
-        <div>
-          <h3>On the Mac</h3>
-          <ul>
-            <li>Same frames, finishes, backdrops, shadows and video export</li>
-            <li>Open screenshots and recordings from files, or drop them on the window</li>
-            <li>Save as PNG, JPEG or MP4 to a file, or to Photos</li>
-            <li>Menu bar commands and keyboard shortcuts, with a shortcuts sheet</li>
-            <li>Pinch, twist and drag a device on the trackpad</li>
-            <li>No Device info tab on the Mac for now</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Device info (iPhone and iPad)</h3>
-          <ul>
-            <li>Model, system, display, battery, hardware and storage</li>
-            <li>Network, sensors, cameras, accessibility and locale</li>
-            <li>Fold and hinge status on iPhone Duo</li>
-            <li>Tells you if a newer iOS is available for your model</li>
-            <li>Search, and export as a PDF</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Requirements</h3>
-          <ul>
-            <li>iPhone or iPad with iOS 26 or later</li>
-            <li>Mac with macOS 26 or later</li>
-            <li>iPhone Duo features need iOS 27.1</li>
-            <li>Currently available through <a href="https://testflight.apple.com/join/SBDHbqY1" rel="noopener">TestFlight</a></li>
-          </ul>
-        </div>
-      </div>
-      <p style="margin-top:32px;">
-        <a class="button" href="https://testflight.apple.com/join/SBDHbqY1" rel="noopener">Join the beta</a>
-        <a class="button secondary" href="support.html">Get support</a>
-        <a class="button secondary" href="privacy.html">Privacy policy</a>
-      </p>
-    </div>
-  </section>
-</main>
-
-<footer>
+</section>
+<section class="stage" id="mockups" style="--n:4.1" data-stage data-bg="#0e0a20" data-glow="106,76,240">
+  <i class="mark" aria-hidden="true" data-bg="#0e0a20" data-glow="106,76,240" style="position:absolute;left:0;top:24.80%;width:1px;height:1px"></i>
+<i class="mark" aria-hidden="true" data-bg="#150a26" data-glow="200,80,200" style="position:absolute;left:0;top:50.00%;width:1px;height:1px"></i>
+<i class="mark" aria-hidden="true" data-bg="#0a1226" data-glow="60,120,240" style="position:absolute;left:0;top:75.20%;width:1px;height:1px"></i>
+  <div class="pin split">
+    <div class="copy"><div class="beat" data-beat="-1.000,-0.500,0.283,0.383">
+        <p class="eyebrow">Device mockups</p>
+        <h2>Every frame. Every finish.</h2>
+        <p>iPhone 16, 17 and 18, iPhone Duo, iPad, Apple Watch or MacBook, portrait or landscape, in the finishes Apple sells.</p>
+      </div><div class="beat" data-beat="0.283,0.383,0.617,0.717">
+        <p class="eyebrow">Backdrops</p>
+        <h2>Backdrops, shadows, sizes.</h2>
+        <p>Your own gradients, patterns or a blurred screenshot, a floor reflection and soft shadow, a headline, then export for Instagram, 1080p, YouTube, link previews and the App Store.</p>
+      </div><div class="beat" data-beat="0.617,0.717,2.000,3.000">
+        <p class="eyebrow">Your device</p>
+        <h2>Everything about your device.</h2>
+        <p>Hardware, battery, display, network, sensors, cameras and more, plus whether your iOS is up to date. Search it, or export the whole report as a PDF.</p>
+      </div></div>
+    <div class="devwrap"><div class="device" data-motion="sway"><img data-beat="-1.000,-0.500,0.273,0.393" src="assets/phone-mockups.png" alt="Choosing a device frame" loading="lazy" width=1306 height=2360><img data-beat="0.273,0.393,0.607,0.727" src="assets/phone-backdrop.png" alt="Backdrop settings" loading="lazy" width=1306 height=2360><img data-beat="0.607,0.727,2.000,3.000" src="assets/phone-device.png" alt="Device information" loading="lazy" width=1306 height=2360></div></div>
+  </div>
+</section>
+<section class="stage" id="canvas" style="--n:4.1" data-stage data-bg="#110a24" data-glow="140,90,255">
+  <i class="mark" aria-hidden="true" data-bg="#110a24" data-glow="140,90,255" style="position:absolute;left:0;top:24.80%;width:1px;height:1px"></i>
+<i class="mark" aria-hidden="true" data-bg="#0c0c28" data-glow="80,110,255" style="position:absolute;left:0;top:50.00%;width:1px;height:1px"></i>
+<i class="mark" aria-hidden="true" data-bg="#170a28" data-glow="190,80,240" style="position:absolute;left:0;top:75.20%;width:1px;height:1px"></i>
+  <div class="pin split flip">
+    <div class="copy"><div class="beat" data-beat="-1.000,-0.500,0.283,0.383">
+        <p class="eyebrow">One canvas</p>
+        <h2>Up to four devices, side by side.</h2>
+        <p>Stand an iPhone, an iPad, a Watch or a Mac next to each other, each with its own frame, finish and screenshot. Made for App Store and website images.</p>
+      </div><div class="beat" data-beat="0.283,0.383,0.617,0.717">
+        <p class="eyebrow">Now on the Mac</p>
+        <h2>The same frames, on the Mac.</h2>
+        <p>A Mac app with the same frames, backdrops and video export, a menu bar and keyboard shortcuts, drag and drop, and save to a file you choose.</p>
+      </div><div class="beat" data-beat="0.617,0.717,2.000,3.000">
+        <p class="eyebrow">iPhone Duo</p>
+        <h2>Made for iPhone Duo.</h2>
+        <p>Split layouts, fold and hinge awareness, frames for every posture, and a layout that follows the device as you open and close it.</p>
+      </div></div>
+    <div class="devwrap"><div class="device wide" data-motion="wide" style="aspect-ratio:16/9"><img data-beat="-1.000,-0.500,0.273,0.393" src="assets/canvas.jpg" alt="Several devices on one canvas" loading="lazy" width=1600 height=900><img data-beat="0.273,0.393,0.607,0.727" src="assets/mac.jpg" alt="Framedevice on the Mac" loading="lazy" width=1600 height=900><img data-beat="0.607,0.727,2.000,3.000" src="assets/duo-open.jpg" alt="An iPhone Duo mockup" loading="lazy" width=1600 height=900></div></div>
+  </div>
+</section>
+<section class="stage numbers" style="--n:2.6" data-stage data-bg="#0d0a22" data-glow="120,70,255">
+  <div class="pin"><div class="row" data-zoom><div><div class="n grad" data-count="4" data-pre="" data-suf="">0</div><div class="l">devices on one canvas</div></div><div><div class="n grad" data-count="3" data-pre="" data-suf="">0</div><div class="l">platforms</div></div><div><div class="n grad" data-count="0" data-pre="" data-suf="">0</div><div class="l">accounts</div></div></div><p class="sentence">iPhone, iPad and Mac. No accounts, no ads and no tracking.</p></div>
+</section>
+<section class="block center" id="details" data-bg="#0a0716" data-glow="106,76,240">
   <div class="wrap">
-    <p>&copy; 2026 Anders Johansson. Framedevice is made by <a href="https://github.com/iDrewn">Anders Johansson</a>.</p>
-    <p>The device frames in Framedevice are original illustrations, not Apple artwork. iPhone, iPad, Apple Watch, Mac, MacBook, macOS and iPhone Duo are trademarks of Apple Inc. Framedevice is an independent app and is not affiliated with or endorsed by Apple.</p>
+    <p class="eyebrow" data-reveal>New in 1.2</p>
+    <h2 data-reveal>The biggest update so far.</h2>
+    <p class="lead" data-reveal>And Framedevice is now on the Mac.</p>
+    <div class="bento"><div class="tile w4 hot" data-reveal><span class="k">Video</span><h3>Video in the frame.</h3><p>Add a screen recording to any device, watch it play in the preview, and export the whole mockup as an MP4 to share or save.</p></div><div class="tile " data-reveal><span class="k">Motion</span><h3>Let the devices move.</h3><p>Turn in, swing, zoom or rise, and export the move as a video, with or without a screen recording.</p></div><div class="tile " data-reveal><span class="k">Callouts</span><h3>Point at what matters.</h3><p>A ring, an arrow, a number or a label that you drag into place.</p></div><div class="tile " data-reveal><span class="k">Sizes</span><h3>Every size in one go.</h3><p>Pick the App Store sizes you need and export them all at once.</p></div><div class="tile " data-reveal><span class="k">Colors</span><h3>Colors from your screenshot.</h3><p>One tap builds a backdrop from your screenshot&rsquo;s own colors, worked out on your device.</p></div><div class="tile w3" data-reveal><span class="k">Share sheet</span><h3>Straight from Photos.</h3><p>Choose pictures or videos in Photos, tap Share and pick Framedevice to put them straight into a mockup.</p></div><div class="tile w3" data-reveal><span class="k">Private</span><h3>Private by design.</h3><p>No accounts, no ads and no tracking. Your screenshots, recordings and device details stay on your device. <a href="privacy.html">Read the privacy policy</a>.</p></div></div>
   </div>
-</footer>
+</section>
+<section class="cta-block" id="get" data-bg="#0a0716" data-glow="106,76,240">
+  <div class="wrap">
+    <img class="icon" src="assets/icon.png" alt="Framedevice app icon" width="132" height="132" data-reveal>
+    <h2 data-reveal>Get Framedevice.</h2>
+    <p class="lead" data-reveal>In TestFlight beta now, on iPhone, iPad and Mac.</p>
+    <div class="cta" data-reveal><a class="pill fill" href="https://testflight.apple.com/join/SBDHbqY1">Join the beta</a><a class="pill line" href="support.html">Support</a></div>
+    
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><p>&copy; 2026 Anders Johansson. Framedevice is made by <a href="https://github.com/iDrewn">Anders Johansson</a>.</p>
+    <p>The device frames in Framedevice are original illustrations, not Apple artwork. iPhone, iPad, Apple Watch, Mac, MacBook, macOS and iPhone Duo are trademarks of Apple Inc. Framedevice is an independent app and is not affiliated with or endorsed by Apple.</p></div></footer>
+<script src="motion.js" defer></script>
 </body>
 </html>
